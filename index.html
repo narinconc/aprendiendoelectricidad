@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>ElectroBot - Chatbot de Electricidad</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:#f1f3f6;
+      min-height:100vh;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+    }
+
+  
+    header{
+      width:100%;
+      background:lightblue;
+      padding:20px;
+      text-align:center;
+      color:white;
+      box-shadow:0 2px 8px rgba(0,0,0,0.2);
+    }
+
+    header h1{
+      font-size:2rem;
+      color:#ffd000;
+      letter-spacing:1px;
+    }
+
+    header p{
+      margin-top:8px;
+      color:#d1d5db;
+    }
+    .contenedor{
+      width:90%;
+      max-width:1000px;
+      margin:40px auto;
+      background:white;
+      border-radius:20px;
+      padding:30px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.1);
+    }
+
+   
+    .chatbot-header{
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:20px;
+      margin-bottom:30px;
+      flex-wrap:wrap;
+    }
+
+    .chatbot-header img{
+      width:120px;
+      height:auto;
+    }
+
+    .chatbot-header h2{
+      font-size:2.5rem;
+      color:#111827;
+    }
+
+    .chatbot-header span{
+      color:#ffbf00;
+    }
+
+  
+    .chatbot-box{
+      width:100%;
+      height:600px;
+      border:3px solid #ffd000;
+      border-radius:18px;
+      overflow:hidden;
+      background:#f9fafb;
+    }
+
+    .chatbot-box iframe{
+      width:100%;
+      height:100%;
+      border:none;
+    }
+
+
+    footer{
+      margin-top:auto;
+      padding:20px;
+      color:#6b7280;
+      text-align:center;
+      font-size:14px;
+    }
+
+    @media(max-width:768px){
+      .chatbot-header h2{
+        font-size:2rem;
+        text-align:center;
+      }
+
+      .chatbot-box{
+        height:500px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+
+  <header>
+    <h1>⚡ Plataforma de Electricidad</h1>
+    <p>Asistente inteligente para aprender electricidad</p>
+  </header>
+
+ 
+  <div class="contenedor">
+
+
+    <div class="chatbot-header">
+      <img src="electrobot.png" alt="ElectroBot">
+
+      <h2>ElectroBot</h2>
+    </div>
+
+ 
+    <div class="chatbot-box">
+
+
+     <iframe
+  title="Typebot"
+  src="https://typebot.co/electro-bot3-p8lpto7"
+  style="border: none; width: 100%; height: 600px"
+></iframe>
+
+
+    </div>
+  </div>
+
+
+  <footer>
+    © 2026 ElectroBot - Curso de Electricidad
+  </footer>
+
+</body>
+</html>
